@@ -1,5 +1,11 @@
 [
     {
+        "title": "Unduh Sertifikat Akreditasi Lembaga",
+        "url": "https://lpm.uinssc.ac.id/2021/02/03/new-data-unduhan-akreditasi/",
+        "icon": "fa-circle-info",
+        "isPriority": true
+    },
+    {
         "title": "Pengumuman Pelaksanaan Wisuda ke-6",
         "url": "https://info.uinssc.ac.id/wp-content/uploads/2026/11/Pengumuman-ttg-Pelaksanaan-Wisuda-Ke-6-UIN-SSC001.pdf",
         "icon": "fa-book",
